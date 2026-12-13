@@ -4,90 +4,90 @@
     "resolved_location": "https://iplists.firehol.org/files/c2_tracker.ipset",
     "snapshot_hash": "34d3bbbac90011f04b1021e3565f8476c6d010206860f95e62ffbc953cd1d368",
     "source_id": "c2_tracker",
-    "updated_at": "2026-12-13T00:19:47.982165Z"
+    "updated_at": "2026-12-13T06:10:44.984488Z"
   },
   "cta_cryptowall": {
     "content_path": "content/cta_cryptowall-6880eae56bffce5fe86fab43ef7f6317929ca9db664b052012e8ca4d2602a230.txt",
     "resolved_location": "https://iplists.firehol.org/files/cta_cryptowall.ipset",
     "snapshot_hash": "6880eae56bffce5fe86fab43ef7f6317929ca9db664b052012e8ca4d2602a230",
     "source_id": "cta_cryptowall",
-    "updated_at": "2026-12-13T00:19:48.370963Z"
+    "updated_at": "2026-12-13T06:10:45.249217Z"
   },
   "cybercrime": {
-    "content_path": "content/cybercrime-47a0efef0d1b783970950f9a2c718013d8e5ad57331b90727455ca24d32a45ed.txt",
+    "content_path": "content/cybercrime-b499b87da9a182a97c2f20f2ae4680507a3948701c3f54809d162d94255e8cfe.txt",
     "resolved_location": "https://iplists.firehol.org/files/cybercrime.ipset",
-    "snapshot_hash": "47a0efef0d1b783970950f9a2c718013d8e5ad57331b90727455ca24d32a45ed",
+    "snapshot_hash": "b499b87da9a182a97c2f20f2ae4680507a3948701c3f54809d162d94255e8cfe",
     "source_id": "cybercrime",
-    "updated_at": "2026-12-13T00:19:47.740444Z"
+    "updated_at": "2026-12-13T06:10:44.796917Z"
   },
   "feodo": {
     "content_path": "content/feodo-9b99b90eacbf0b382f31e65a310b446529eb9a004e4680f29b3830fd417d8d6c.txt",
     "resolved_location": "https://iplists.firehol.org/files/feodo.ipset",
     "snapshot_hash": "9b99b90eacbf0b382f31e65a310b446529eb9a004e4680f29b3830fd417d8d6c",
     "source_id": "feodo",
-    "updated_at": "2026-12-13T00:19:48.739884Z"
+    "updated_at": "2026-12-13T06:10:45.425666Z"
   },
   "feodo_badips": {
     "content_path": "content/feodo_badips-9a36e885724e96aca2a00587a46883d52adea0688c59e4452f8e80cf80928388.txt",
     "resolved_location": "https://iplists.firehol.org/files/feodo_badips.ipset",
     "snapshot_hash": "9a36e885724e96aca2a00587a46883d52adea0688c59e4452f8e80cf80928388",
     "source_id": "feodo_badips",
-    "updated_at": "2026-12-13T00:19:48.999413Z"
+    "updated_at": "2026-12-13T06:10:45.580076Z"
   },
   "firehol_webclient": {
-    "content_path": "content/firehol_webclient-b03917630453789989e5dc18868d3e3c36e162f7a3aafcde919d4c057ad1c9e2.txt",
+    "content_path": "content/firehol_webclient-8450a4d2d88ebe1f2e93b0b74cd07b87c34bfa98dd6822c55ed242773bcba951.txt",
     "resolved_location": "https://iplists.firehol.org/files/firehol_webclient.netset",
-    "snapshot_hash": "b03917630453789989e5dc18868d3e3c36e162f7a3aafcde919d4c057ad1c9e2",
+    "snapshot_hash": "8450a4d2d88ebe1f2e93b0b74cd07b87c34bfa98dd6822c55ed242773bcba951",
     "source_id": "firehol_webclient",
-    "updated_at": "2026-12-13T00:19:48.103185Z"
+    "updated_at": "2026-12-13T06:10:45.065098Z"
   },
   "iblocklist_abuse_palevo": {
     "content_path": "content/iblocklist_abuse_palevo-83c750abd8a667265dbdd30ebec6a4cfa7796a3c42e92b0f2d3e2196ef4c2ac8.txt",
     "resolved_location": "https://iplists.firehol.org/files/iblocklist_abuse_palevo.netset",
     "snapshot_hash": "83c750abd8a667265dbdd30ebec6a4cfa7796a3c42e92b0f2d3e2196ef4c2ac8",
     "source_id": "iblocklist_abuse_palevo",
-    "updated_at": "2026-12-13T00:19:50.102773Z"
+    "updated_at": "2026-12-13T06:10:46.210609Z"
   },
   "iblocklist_abuse_spyeye": {
     "content_path": "content/iblocklist_abuse_spyeye-f8adfe70447c26f0e8f02cc02d243d39f9a621433666b359003ae46dc7609f4e.txt",
     "resolved_location": "https://iplists.firehol.org/files/iblocklist_abuse_spyeye.netset",
     "snapshot_hash": "f8adfe70447c26f0e8f02cc02d243d39f9a621433666b359003ae46dc7609f4e",
     "source_id": "iblocklist_abuse_spyeye",
-    "updated_at": "2026-12-13T00:19:49.618556Z"
+    "updated_at": "2026-12-13T06:10:45.759562Z"
   },
   "iblocklist_abuse_zeus": {
     "content_path": "content/iblocklist_abuse_zeus-42ad299d851cbb33626ee563ed474f26d3f97818dfe4b295505c75e47223af32.txt",
     "resolved_location": "https://iplists.firehol.org/files/iblocklist_abuse_zeus.netset",
     "snapshot_hash": "42ad299d851cbb33626ee563ed474f26d3f97818dfe4b295505c75e47223af32",
     "source_id": "iblocklist_abuse_zeus",
-    "updated_at": "2026-12-13T00:19:49.850090Z"
+    "updated_at": "2026-12-13T06:10:45.918490Z"
   },
   "iblocklist_malc0de": {
     "content_path": "content/iblocklist_malc0de-1d0ffd461f3110ca9dc211dd3bb3aa03e4f0047a801bbdcca57f4b31656d8844.txt",
     "resolved_location": "https://iplists.firehol.org/files/iblocklist_malc0de.netset",
     "snapshot_hash": "1d0ffd461f3110ca9dc211dd3bb3aa03e4f0047a801bbdcca57f4b31656d8844",
     "source_id": "iblocklist_malc0de",
-    "updated_at": "2026-12-13T00:19:50.469481Z"
+    "updated_at": "2026-12-13T06:10:46.391913Z"
   },
   "private_special": {
     "content_path": "content/private_special-944334239dc81dbd53f9e9a8ce2da49e1e1bda60f298644f631b5248132b5514.txt",
     "resolved_location": "/work/feeds/manual/whitelists/whitelist-private-and-special.netset",
     "snapshot_hash": "944334239dc81dbd53f9e9a8ce2da49e1e1bda60f298644f631b5248132b5514",
     "source_id": "private_special",
-    "updated_at": "2026-12-13T00:19:50.851153Z"
+    "updated_at": "2026-12-13T06:10:46.580032Z"
   },
   "vxvault": {
     "content_path": "content/vxvault-0cf9f254664cd13a7cdd938fb349bacd8db6b51416aa4a733d364be17897db36.txt",
     "resolved_location": "https://iplists.firehol.org/files/vxvault.ipset",
     "snapshot_hash": "0cf9f254664cd13a7cdd938fb349bacd8db6b51416aa4a733d364be17897db36",
     "source_id": "vxvault",
-    "updated_at": "2026-12-13T00:19:50.850133Z"
+    "updated_at": "2026-12-13T06:10:46.579117Z"
   },
   "whitelist_overrides": {
     "content_path": "content/whitelist_overrides-aea576b1a48389f93a0d83c63c7294c26894297fedc3fa3f3f21b3da45495df8.txt",
     "resolved_location": "/work/feeds/manual/whitelists/whitelist-overrides.netset",
     "snapshot_hash": "aea576b1a48389f93a0d83c63c7294c26894297fedc3fa3f3f21b3da45495df8",
     "source_id": "whitelist_overrides",
-    "updated_at": "2026-12-13T00:19:50.851944Z"
+    "updated_at": "2026-12-13T06:10:46.580746Z"
   }
 }
